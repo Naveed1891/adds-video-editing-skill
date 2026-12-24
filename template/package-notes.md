@@ -1,8 +1,8 @@
 # Using the template
 
 These are the proven source files from the reference build. Copy them into a
-Remotion project's `src/<client>/` and adapt. (In this archive, `studio/` is a
-ready Remotion project — reuse it instead of scaffolding.)
+Remotion project's `src/<client>/` and adapt. If the user already has a Remotion project,
+reuse it; otherwise scaffold one as below.
 
 ## Files
 - `timeline.ts` — scene boundaries (frames @30fps) and `TOTAL_FRAMES`.
@@ -13,8 +13,9 @@ ready Remotion project — reuse it instead of scaffolding.)
 - `Composition.tsx` — sequences scenes + `<Audio>` beat (reference export name `Hoptex`).
 - `BRIEF.example.md` — fill a copy per client.
 
-## Scaffold a Remotion project (if not reusing studio/)
+## Scaffold a Remotion project
 ```
+npm init -y
 npm i remotion @remotion/cli @remotion/google-fonts react react-dom
 ```
 `package.json`: `"type":"module"`. Add `src/Root.tsx`:

@@ -16,25 +16,25 @@ brand-colour / tint treatment for contrast (see design-rules).
 | 8 | banking* | 16–19s | Service card + payoff word | A real product card (no fake money) |
 | 9 | accreditation | 19–21s | Trust badges (**tint**) | Real registrations/accreditations |
 | 10 | growing | 21–23s | Dot-grid "and growing" | A real reach/scale line |
-| 11 | finale | 23–29s | Region dot-map + CTA | UK/region map + "Your <thing> starts here" |
+| 11 | finale | 23–29s | Region dot-map + CTA | Region map + "Your <thing> starts here" |
 | 12 | endcard | 29–31.2s | Logo + CTA | Logo (above its slogan) + real CTA, no fake URL |
 
 \*Scenes 4 and 8 are "card" scenes — adapt the card UI to the topic:
-- **LLC / Ltd formation** → "Registered" status card (company name placeholder,
-  "Incorporated at Companies House/State", verified Name/Director/Address chips).
-- **EIN / ITIN** → an application/approved card (status "Approved", agency name,
-  masked reference, next-step chips) — no real/fake SSN-like numbers.
-- **VAT / accounts** → a filing/calendar card (deadlines met, filings list).
-- **Banking / payments** → multi-currency card (currencies + "Active", NO amounts).
+- **One-off service with a clear result** → a "Completed" status card (customer name
+  placeholder, what was delivered, 2–3 verified-item chips).
+- **Application or approval** → an approved card (status "Approved", issuing body,
+  next-step chips) — no real or fake ID/reference numbers.
+- **Ongoing or scheduled service** → a calendar/checklist card (tasks done, deadlines met).
+- **Product, app or account** → a feature-list card (real features + "Active", NO amounts).
 
 ## Mapping tips per topic
 - The **hook** stat and **proof** scene must use the site's real numbers.
 - The **wedo** keyword = the topic (one or two words, big).
 - The **accreditation** chips = the exact bodies the site lists.
-- The **finale** map = the region the service targets (US map for US LLC/EIN/ITIN,
-  UK map for Ltd; swap the SVG in `public/`).
-- The **endcard** uses the supplied logo; CTA reflects the topic ("Form your LLC
-  today", "Get your EIN", etc.).
+- The **finale** map = the region the service targets (`uk.svg` is only a sample;
+  swap the SVG in `public/` to match).
+- The **endcard** uses the supplied logo; CTA reflects the topic ("Start your
+  <thing> today", "Get your <thing>", etc.).
 
 Adjust scene count/length for the topic, but keep: hook → brand → service →
 card → proof → card → trust → finale → logo.

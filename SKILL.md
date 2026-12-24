@@ -2,10 +2,9 @@
 name: adds-video-editing-skill
 description: >-
   Create a branded, kinetic-typography advertisement video (1080x1920 vertical,
-  ~31s, rendered with Remotion) for a company's service — e.g. LLC registration,
-  EIN, ITIN, UK limited company formation, VAT, accounting, banking/merchant
-  services, or any service a business offers. Use whenever the user wants to
-  make, generate, or edit a promo/ad/reel video for a business. The user
+  ~31s, rendered with Remotion) for any product or service a business offers, in
+  any industry. Use whenever the user wants to make, generate, or edit a
+  promo/ad/reel video for a business. The user
   provides a WEBSITE URL, a LOGO, and a TOPIC/service. The skill scrapes the
   website for accurate, real content (no dummy data), uses the supplied logo and
   the brand's own colours and font, asks which animation/transition style to
@@ -21,15 +20,14 @@ accent **dot** threading the film, Figma-style **selection boxes**, year/label
 **logo end-card** — all synced to a generated beat. Every run produces a
 *different* animation feel based on the style the user picks.
 
-The proven reference build lives in `studio/src/hoptex/` of this archive and is
-mirrored in this skill's `template/`. Reuse it; do not start from scratch.
+The proven reference build is in this skill's `template/`. Reuse it; do not start
+from scratch.
 
 ## Step 0 — Collect the three inputs (ask if missing)
 1. **Website URL** — the company's site, to scrape real content from.
 2. **Logo** — a file path or image (transparent PNG preferred). Save it to the
    render project's `public/` and use it in the brand reveal + end-card.
-3. **Topic / service** — what the video advertises (LLC registration, EIN, ITIN,
-   Ltd formation, VAT, bookkeeping, banking, etc.).
+3. **Topic / service** — the product or service the video advertises.
 
 If any is missing, ask for it before doing anything else.
 
@@ -62,9 +60,9 @@ chosen topic. Confirm the hook stat, the service shown in the card, the proof
 scene numbers, and the CTA are all real.
 
 ## Step 4 — Build the Remotion composition
-Work inside a Remotion project (reuse `studio/` in this archive, or scaffold one
-with the deps in `template/package-notes.md`). Create a new module (e.g.
-`src/<client>/`) from the `template/` files:
+Work inside a Remotion project: reuse the user's existing one if there is one,
+otherwise scaffold it by following `template/package-notes.md`. Create a new
+module (e.g. `src/<client>/`) from the `template/` files:
 - `timeline.ts` — scene boundaries (keep ~31.2s / 936 frames @30fps, or adjust).
 - `kit.tsx` — primitives (fonts, stages, dot, selection box, pills, cards, stars,
   badges). **Swap tokens:** load the brand font, set the accent palette, point the
@@ -98,7 +96,7 @@ send it to the user, and state what's included. Offer per-scene tweaks.
 - `references/beat-sheet.md` — the 12-beat structure and how to map content.
 - `references/animation-styles.md` — the animation/transition presets to offer.
 - `template/` — the working source to copy and adapt.
-- `assets/beat.py`, `assets/uk.svg` — audio generator and UK map.
+- `assets/beat.py`, `assets/uk.svg` — audio generator and sample region map.
 
 ## Hard rules
 - Real, scraped facts only — no dummy numbers, balances, or invented URLs.
